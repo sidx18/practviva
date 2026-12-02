@@ -1,0 +1,5 @@
+# Ignore log files and temporary folders
+*.log
+temp/
+.env
+__pycache__/

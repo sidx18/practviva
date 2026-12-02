@@ -1,0 +1,5 @@
+Practice Notes
+--------------
+Line 1: Initial draft for git commit.
+Line 2: Try changing this line to see git diff output.
+Line 3: Remember to check git log --oneline.

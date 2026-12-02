@@ -1,0 +1,9 @@
+{
+  "app_name": "git-prac-demo",
+  "version": "1.0.0",
+  "environment": "development",
+  "features": {
+    "dark_mode": false,
+    "auto_save": true
+  }
+}
